@@ -1,0 +1,10 @@
+[Unit]
+Description=Telegram Webhook Checker
+After=network.target
+
+[Service]
+Type=simple
+User=www
+WorkingDirectory=/www/wwwroot/onetap.com.ua
+ExecStart=/www/wwwroot/onetap.com.ua/bin/check-telegram-webhook.sh
+Restart=on-failure

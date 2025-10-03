@@ -1,0 +1,92 @@
+{
+  "_ace-CW-vWD_w.js": {
+    "file": "assets/ace-CW-vWD_w.js",
+    "name": "ace"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-SQpgMksF.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/coffee-delivery.css": {
+    "file": "assets/coffee-delivery-B_zRTI6W.css",
+    "src": "resources/css/coffee-delivery.css",
+    "isEntry": true
+  },
+  "resources/css/flower-delivery.css": {
+    "file": "assets/flower-delivery-Dw-91slZ.css",
+    "src": "resources/css/flower-delivery.css",
+    "isEntry": true
+  },
+  "resources/css/food-delivery.css": {
+    "file": "assets/food-delivery-CdDwxwzG.css",
+    "src": "resources/css/food-delivery.css",
+    "isEntry": true
+  },
+  "resources/css/grocery-store.css": {
+    "file": "assets/grocery-store-B0OqRe0y.css",
+    "src": "resources/css/grocery-store.css",
+    "isEntry": true
+  },
+  "resources/css/landing.css": {
+    "file": "assets/landing-CW7RAXqG.css",
+    "src": "resources/css/landing.css",
+    "isEntry": true
+  },
+  "resources/css/onetaplite.css": {
+    "file": "assets/onetaplite-BPuRMXos.css",
+    "src": "resources/css/onetaplite.css",
+    "isEntry": true
+  },
+  "resources/css/shoe-store.css": {
+    "file": "assets/shoe-store-C_IduoFB.css",
+    "src": "resources/css/shoe-store.css",
+    "isEntry": true
+  },
+  "resources/css/taptoearn.css": {
+    "file": "assets/taptoearn-BFcRlrRu.css",
+    "src": "resources/css/taptoearn.css",
+    "isEntry": true
+  },
+  "resources/css/water-delivery.css": {
+    "file": "assets/water-delivery-CyDlt5vy.css",
+    "src": "resources/css/water-delivery.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CbEvcXly.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/connect.js": {
+    "file": "assets/connect-CXoh-wfa.js",
+    "name": "connect",
+    "src": "resources/js/connect.js",
+    "isEntry": true
+  },
+  "resources/js/main.js": {
+    "file": "assets/main-EbUKm5bO.js",
+    "name": "main",
+    "src": "resources/js/main.js",
+    "isEntry": true,
+    "imports": [
+      "_ace-CW-vWD_w.js"
+    ]
+  },
+  "resources/js/onetaplite.js": {
+    "file": "assets/onetaplite-DL2pxsk1.js",
+    "name": "onetaplite",
+    "src": "resources/js/onetaplite.js",
+    "isEntry": true,
+    "imports": [
+      "_ace-CW-vWD_w.js"
+    ]
+  },
+  "resources/js/taptoearn.js": {
+    "file": "assets/taptoearn-B-VANBg8.js",
+    "name": "taptoearn",
+    "src": "resources/js/taptoearn.js",
+    "isEntry": true
+  }
+}

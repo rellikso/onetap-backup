@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Telegram webhook check every minute
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+Unit=telegram-webhook.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,15 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="contacts_apple-chat-new" clip-path="url(#clip0_1416_2822)">
+<circle id="Ellipse 806" cx="36.0098" cy="36" r="36" fill="url(#paint0_linear_1416_2822)"/>
+<path id="Vector" d="M33.2595 45.0288C34.1517 45.1563 35.044 45.2413 35.9788 45.2413C43.7117 45.2413 50 40.0152 50 33.5994C50 27.1836 43.7542 22 36.0212 22C28.2883 22 22 27.2261 22 33.6419C22 37.8483 24.6768 41.5023 28.6707 43.5417C28.6707 43.6692 28.6707 43.7967 28.6707 43.9666C28.6707 45.1988 26.6313 46.8134 26.7587 46.8134C28.7982 46.8134 30.2428 45.5387 31.22 45.2413C32.0273 45.0288 32.4947 44.9863 33.2595 45.0288Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1416_2822" x1="36.0098" y1="-8.86386e-07" x2="36.0098" y2="72" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7EF86A"/>
+<stop offset="1" stop-color="#21D521"/>
+</linearGradient>
+<clipPath id="clip0_1416_2822">
+<rect width="72" height="72" fill="white"/>
+</clipPath>
+</defs>
+</svg>
